@@ -8,7 +8,7 @@
  * @param radius радиус шара
  */
 Ball::Ball(const Velocity & velocity, const Point & center, double radius, const Color & color)
-:velocity(velocity), center(center), radius(radius), color(color) {
+:velocity(velocity), center(center), radius(radius), color(color), mass(M_PI * radius * radius * radius * 4. / 3) {
 }
 
 /**
@@ -77,5 +77,5 @@ double Ball::getRadius() const {
  */
 double Ball::getMass() const {
     // TODO: место для доработки
-    return M_PI * radius * radius * radius * 4. / 3;
+    return mass;
 }

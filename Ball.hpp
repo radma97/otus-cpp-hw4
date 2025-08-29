@@ -20,4 +20,5 @@ private:
     Point center;
     const double radius;
     const Color color;
+    const double mass;
 };
